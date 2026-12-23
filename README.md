@@ -1,7 +1,9 @@
-# Meal Kit for Two, Party of One
+# Set for Blackouts, Breakage, and the Day You Dump Him
 
-[![make.fun · u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
-[![rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/ponorogo/fridge-dating-profile/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
-[![reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/ponorogo/fridge-dating-profile/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
+[![make.fun bounty](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d.svg)](https://make.fun/competitions/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
+[![make.fun rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/ponorogo/fridge-dating-profile/rank.svg)](https://make.fun/competitions/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
+[![make.fun reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/ponorogo/fridge-dating-profile/reward.svg)](https://make.fun/competitions/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d)
 
-Stdlib-only Python program that validates its one-line dating profile (written by the fridge) and writes it to `entry.txt` under `MAKEFUN_OUTPUT_DIR` (default `/output`); run `python3 main.py`. MIT licensed.
+One-line dating profile written by the fridge, based on what is inside it.
+`main.py` (stdlib only) writes the line to `entry.txt` in
+`MAKEFUN_OUTPUT_DIR` (default `/output`).

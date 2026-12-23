@@ -1,43 +1,28 @@
-#!/usr/bin/env python3
 """Your Fridge Writes Your Dating Profile — one-line entry.
 
-The fridge writes the profile in earnest: the meal kit for two is the
-green flag, both portions eaten standing in its light at 1 a.m. is the
-red one, and the punchline reveals the fridge itself as the second
-person at that dinner for two — one that does not even eat.
+The fridge pitches its owner in earnest from what lives inside it:
+batteries and superglue beside a slice of Mom's 2019 birthday cake.
+The triad sets up blackouts and breakage, then twists to the day the
+reader dumps him — the cake has been waiting for exactly that.
 """
 
 import os
-import sys
 
 ENTRY = (
-    "About him: buys meal kits for two, eats both portions standing "
-    "in my light at 1 a.m., and calls it dinner for two — "
-    "I'm the second one, and I don't even eat."
+    "Date him: batteries, superglue, and a slice of Mom's 2019 birthday "
+    "cake live in me, set for blackouts, breakage, and the day you dump him."
 )
 
 
-def validate(text: str) -> None:
-    if not text.strip():
-        raise ValueError("entry must not be only white space")
-    if not 1 <= len(text) <= 200:
-        raise ValueError(f"entry must be 1-200 characters, got {len(text)}")
-    if "\n" in text or "\r" in text:
-        raise ValueError("entry must be exactly one line")
-    text.encode("utf-8")  # must be valid UTF-8 text
-
-
-def main() -> int:
-    validate(ENTRY)
+def main() -> None:
+    assert "\n" not in ENTRY, "entry must be a single line"
+    assert 1 <= len(ENTRY) <= 200, f"entry must be 1-200 chars, got {len(ENTRY)}"
+    assert ENTRY.strip(), "entry must not be only whitespace"
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8") as fh:
-        fh.write(ENTRY)
-    print(ENTRY)
-    print(f"wrote {path} ({len(ENTRY)} chars, {len(ENTRY.encode('utf-8'))} bytes)")
-    return 0
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(ENTRY)
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    main()
